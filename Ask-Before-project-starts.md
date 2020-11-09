@@ -5,7 +5,7 @@
 
 # Items to take into account to define expectations
 
-##General
+## General
 1. Should software be compliant with regulatory requirements? (e.g. HIPPA)
 
 ## Process oriented
